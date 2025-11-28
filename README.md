@@ -1,6 +1,9 @@
 你可能需要的内容：
+
 pip install flet
+
 pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
 # 安装 ModelScope (负责下载和加载模型)
 pip install modelscope
 
