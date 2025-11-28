@@ -13,8 +13,12 @@ pip install diffusers transformers accelerate
 
 
 flet支持打包：
+
 pip install flet pyinstaller
+
 flet pack app.py --name "Z-Image-Studio"
+
 打包完成后，您会在项目目录下的 dist/Z-Image-Studio 文件夹中找到最终的 .exe 文件。
+
 
 记得自己安装Z-IMAGE\CUDA等必备库
